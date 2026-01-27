@@ -1,0 +1,266 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* =========================
+   VARIABLES DE COLOR
+========================= */
+:root {
+  --rosa: #f4b6c2;
+  --rosa-oscuro: #e598a6;
+  --crema: #fff6ec;
+  --marron: #6b4f4f;
+  --texto: #3a2d2d;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  background-color: var(--crema);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  min-height: 60vh;
+  background:
+    linear-gradient(
+      rgba(244,182,194,0.75),
+      rgba(229,152,166,0.75)
+    ),
+    url("img/hero.png") center / cover no-repeat;
+
+  color: var(--marron);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  max-width: 500px;
+  margin-bottom: 30px;
+  font-size: 1.05rem;
+}
+
+/* =========================
+   BOTÓN PRINCIPAL
+========================= */
+.btn-principal {
+  background-color: var(--marron);
+  color: white;
+  padding: 14px 26px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-principal:hover {
+  background-color: #543b3b;
+  transform: scale(1.05);
+}
+
+/* =========================
+   SECCIONES
+========================= */
+section {
+  max-width: 900px;
+  margin: 70px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--marron);
+}
+
+/* =========================
+   SOBRE
+========================= */
+.sobre p {
+  text-align: center;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* =========================
+   PRODUCTOS
+========================= */
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.producto {
+  background-color: white;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.producto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+.producto h3 {
+  margin-bottom: 10px;
+  color: var(--marron);
+}
+
+/* =========================
+   POR QUÉ ELEGIRNOS
+========================= */
+.porque ul {
+  list-style: none;
+  max-width: 600px;
+  margin: auto;
+}
+
+.porque li {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+/* =========================
+   CONTACTO
+========================= */
+.contacto {
+  text-align: center;
+}
+
+.contacto p {
+  max-width: 500px;
+  margin: 0 auto 25px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background-color: #f1e2d3;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 0.85rem;
+  color: #5c4545;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+}
+/* =========================
+   WHATSAPP FLOTANTE
+========================= */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 54px;
+  height: 54px;
+  background-color: #25d366;
+  color: white;
+  font-size: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.whatsapp-float.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+/* =========================
+   GALERÍA
+========================= */
+.galeria {
+  text-align: center;
+}
+
+.galeria-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.galeria-grid img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+/* =========================
+   GALERÍA
+========================= */
+.galeria {
+  text-align: center;
+}
+
+.galeria-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.galeria-grid img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+/* =========================
+   NOTA DE PEDIDOS
+========================= */
+.nota-pedido {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 20px;
+}
+/* =========================
+   INFO EXTRA
+========================= */
+.info-extra {
+  margin-top: 15px;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
